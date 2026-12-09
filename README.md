@@ -89,5 +89,6 @@
 ## Database
 |  |
 | ------- |
+| [0620-not-boring-movies](https://github.com/rajapriyan22/Leetcode/tree/master/0620-not-boring-movies) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rajapriyan22/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 <!---LeetCode Topics End-->
