@@ -101,5 +101,6 @@
 | [1211-queries-quality-and-percentage](https://github.com/rajapriyan22/Leetcode/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/rajapriyan22/Leetcode/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rajapriyan22/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1934-confirmation-rate](https://github.com/rajapriyan22/Leetcode/tree/master/1934-confirmation-rate) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/rajapriyan22/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
