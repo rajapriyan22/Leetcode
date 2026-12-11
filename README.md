@@ -23,6 +23,7 @@
 | [0152-maximum-product-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0228-summary-ranges](https://github.com/rajapriyan22/Leetcode/tree/master/0228-summary-ranges) |
 | [0456-132-pattern](https://github.com/rajapriyan22/Leetcode/tree/master/0456-132-pattern) |
+| [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0713-subarray-product-less-than-k](https://github.com/rajapriyan22/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rajapriyan22/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -34,6 +35,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
 | [2899-last-visited-integers](https://github.com/rajapriyan22/Leetcode/tree/master/2899-last-visited-integers) |
 | [3174-clear-digits](https://github.com/rajapriyan22/Leetcode/tree/master/3174-clear-digits) |
 ## Greedy
@@ -111,4 +113,8 @@
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/rajapriyan22/Leetcode/tree/master/0456-132-pattern) |
+## Matrix
+|  |
+| ------- |
+| [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
 <!---LeetCode Topics End-->
