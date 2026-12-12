@@ -31,6 +31,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajapriyan22/Leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajapriyan22/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/rajapriyan22/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2899-last-visited-integers](https://github.com/rajapriyan22/Leetcode/tree/master/2899-last-visited-integers) |
 ## Simulation
@@ -61,6 +62,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajapriyan22/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
 ## Stack
 |  |
 | ------- |
@@ -122,4 +124,5 @@
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
+| [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
 <!---LeetCode Topics End-->
