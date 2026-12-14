@@ -118,6 +118,7 @@
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rajapriyan22/Leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1587-bank-account-summary-ii](https://github.com/rajapriyan22/Leetcode/tree/master/1587-bank-account-summary-ii) |
 | [1729-find-followers-count](https://github.com/rajapriyan22/Leetcode/tree/master/1729-find-followers-count) |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/rajapriyan22/Leetcode/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1934-confirmation-rate](https://github.com/rajapriyan22/Leetcode/tree/master/1934-confirmation-rate) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/rajapriyan22/Leetcode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Ordered Set
