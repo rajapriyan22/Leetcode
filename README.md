@@ -7,16 +7,19 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/rajapriyan22/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## String
 |  |
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/rajapriyan22/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3174-clear-digits](https://github.com/rajapriyan22/Leetcode/tree/master/3174-clear-digits) |
 ## Counting
 |  |
 | ------- |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/rajapriyan22/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Array
 |  |
 | ------- |
@@ -132,4 +135,8 @@
 | ------- |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
 | [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
