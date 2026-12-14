@@ -4,6 +4,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/rajapriyan22/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -11,6 +12,7 @@
 ## String
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/rajapriyan22/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
@@ -18,6 +20,7 @@
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/rajapriyan22/Leetcode/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 ## Array
@@ -139,4 +142,8 @@
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/rajapriyan22/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
