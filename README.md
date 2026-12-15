@@ -102,6 +102,7 @@
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/rajapriyan22/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajapriyan22/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -146,4 +147,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Math
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajapriyan22/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
