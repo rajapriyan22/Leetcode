@@ -36,6 +36,7 @@
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0713-subarray-product-less-than-k](https://github.com/rajapriyan22/Leetcode/tree/master/0713-subarray-product-less-than-k) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rajapriyan22/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rajapriyan22/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajapriyan22/Leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -50,6 +51,7 @@
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2899-last-visited-integers](https://github.com/rajapriyan22/Leetcode/tree/master/2899-last-visited-integers) |
 | [3174-clear-digits](https://github.com/rajapriyan22/Leetcode/tree/master/3174-clear-digits) |
@@ -64,6 +66,7 @@
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rajapriyan22/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/rajapriyan22/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
@@ -161,6 +164,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Math
 |  |
