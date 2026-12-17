@@ -26,6 +26,7 @@
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0039-combination-sum) |
 | [0152-maximum-product-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajapriyan22/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0228-summary-ranges](https://github.com/rajapriyan22/Leetcode/tree/master/0228-summary-ranges) |
@@ -160,4 +161,8 @@
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajapriyan22/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
