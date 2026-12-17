@@ -27,6 +27,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/rajapriyan22/Leetcode/tree/master/0046-permutations) |
 | [0152-maximum-product-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajapriyan22/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0228-summary-ranges](https://github.com/rajapriyan22/Leetcode/tree/master/0228-summary-ranges) |
@@ -165,4 +166,5 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/rajapriyan22/Leetcode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
