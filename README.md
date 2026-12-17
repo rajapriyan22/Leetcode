@@ -42,6 +42,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajapriyan22/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rajapriyan22/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/rajapriyan22/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 | [2899-last-visited-integers](https://github.com/rajapriyan22/Leetcode/tree/master/2899-last-visited-integers) |
@@ -49,6 +50,7 @@
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2899-last-visited-integers](https://github.com/rajapriyan22/Leetcode/tree/master/2899-last-visited-integers) |
 | [3174-clear-digits](https://github.com/rajapriyan22/Leetcode/tree/master/3174-clear-digits) |
 ## Greedy
@@ -80,6 +82,7 @@
 | ------- |
 | [0456-132-pattern](https://github.com/rajapriyan22/Leetcode/tree/master/0456-132-pattern) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3174-clear-digits](https://github.com/rajapriyan22/Leetcode/tree/master/3174-clear-digits) |
 ## Monotonic Stack
 |  |
@@ -158,6 +161,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Math
 |  |
 | ------- |
