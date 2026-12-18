@@ -45,6 +45,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rajapriyan22/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/rajapriyan22/Leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rajapriyan22/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/rajapriyan22/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
@@ -64,6 +65,7 @@
 | [0410-split-array-largest-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rajapriyan22/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/rajapriyan22/Leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/rajapriyan22/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Sorting
 |  |
