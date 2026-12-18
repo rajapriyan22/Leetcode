@@ -86,6 +86,7 @@
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/rajapriyan22/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0456-132-pattern](https://github.com/rajapriyan22/Leetcode/tree/master/0456-132-pattern) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -166,6 +167,7 @@
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/rajapriyan22/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -179,4 +181,8 @@
 | ------- |
 | [0039-combination-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/rajapriyan22/Leetcode/tree/master/0046-permutations) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/rajapriyan22/Leetcode/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
