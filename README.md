@@ -33,6 +33,7 @@
 | [0152-maximum-product-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rajapriyan22/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0228-summary-ranges](https://github.com/rajapriyan22/Leetcode/tree/master/0228-summary-ranges) |
+| [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0410-split-array-largest-sum](https://github.com/rajapriyan22/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0456-132-pattern](https://github.com/rajapriyan22/Leetcode/tree/master/0456-132-pattern) |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
@@ -82,6 +83,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/rajapriyan22/Leetcode/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
 ## Two Pointers
 |  |
@@ -114,6 +116,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0713-subarray-product-less-than-k](https://github.com/rajapriyan22/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajapriyan22/Leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -174,6 +177,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/rajapriyan22/Leetcode/tree/master/0225-implement-stack-using-queues) |
+| [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/rajapriyan22/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -197,4 +201,12 @@
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rajapriyan22/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
