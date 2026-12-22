@@ -41,6 +41,7 @@
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0713-subarray-product-less-than-k](https://github.com/rajapriyan22/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
+| [0994-rotting-oranges](https://github.com/rajapriyan22/Leetcode/tree/master/0994-rotting-oranges) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rajapriyan22/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rajapriyan22/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rajapriyan22/Leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -170,6 +171,7 @@
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
+| [0994-rotting-oranges](https://github.com/rajapriyan22/Leetcode/tree/master/0994-rotting-oranges) |
 | [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
 ## Bit Manipulation
 |  |
@@ -211,4 +213,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rajapriyan22/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/rajapriyan22/Leetcode/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
