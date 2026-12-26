@@ -39,6 +39,7 @@
 | [0456-132-pattern](https://github.com/rajapriyan22/Leetcode/tree/master/0456-132-pattern) |
 | [0498-diagonal-traverse](https://github.com/rajapriyan22/Leetcode/tree/master/0498-diagonal-traverse) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rajapriyan22/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/rajapriyan22/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0994-rotting-oranges](https://github.com/rajapriyan22/Leetcode/tree/master/0994-rotting-oranges) |
@@ -80,6 +81,7 @@
 |  |
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/rajapriyan22/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0628-maximum-product-of-three-numbers](https://github.com/rajapriyan22/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/rajapriyan22/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rajapriyan22/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -196,6 +198,7 @@
 ## Math
 |  |
 | ------- |
+| [0628-maximum-product-of-three-numbers](https://github.com/rajapriyan22/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajapriyan22/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rajapriyan22/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Backtracking
