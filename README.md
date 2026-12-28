@@ -54,6 +54,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rajapriyan22/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/rajapriyan22/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rajapriyan22/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/rajapriyan22/Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/rajapriyan22/Leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/rajapriyan22/Leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1861-rotating-the-box](https://github.com/rajapriyan22/Leetcode/tree/master/1861-rotating-the-box) |
